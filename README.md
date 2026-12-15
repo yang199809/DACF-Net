@@ -1,6 +1,6 @@
 # DACF-Net
 
-MMDetection-style training code for [DACF-Net](https://doi.org/10.1080/17538947.2026.2696657), a SAR ship detection and instance segmentation model. The detector combines Hybrid Task Cascade, MSAGFPN and CAGARPNHead.
+Training code for [DACF-Net](https://doi.org/10.1080/17538947.2026.2696657), a SAR ship detection and instance segmentation model. The detector combines Hybrid Task Cascade, MSAGFPN and CAGARPNHead.
 
 ## Layout
 
