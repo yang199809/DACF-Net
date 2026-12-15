@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use DACF-Net, please cite the paper below."
+title: "DACF-Net"
+preferred-citation:
+  type: article
+  title: "DACF-net: a dynamic attention and context fusion network with geometry-aware multi-scale refinement for SAR ship instance segmentation"
+  authors:
+    - given-names: Shuang
+      family-names: Yang
+      orcid: https://orcid.org/0000-0002-1022-8872
+    - given-names: Xiang
+      family-names: Zhang
+    - given-names: Wentao
+      family-names: An
+    - given-names: Zhiqing
+      family-names: Li
+    - given-names: Nengcheng
+      family-names: Chen
+  journal: "International Journal of Digital Earth"
+  year: 2026
+  volume: 19
+  issue: 2
+  doi: "10.1080/17538947.2026.2696657"
